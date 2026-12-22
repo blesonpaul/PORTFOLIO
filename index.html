@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLESON PAUL S — Cinematic Resume Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Custom Magnetic Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Cinema Letterbox Bars -->
+  <div class="letterbox top" id="lbTop"></div>
+  <div class="letterbox bottom" id="lbBottom"></div>
+
+  <!-- Pre-Entry Cinema Curtain -->
+  <div class="intro-curtain" id="introCurtain">
+    <div class="grid-bg"></div>
+    <div class="vignette"></div>
+    <div class="intro-content">
+      <p class="intro-kicker">KPRIET • COIMBATORE • PORTFOLIO REEL</p>
+      <h1 class="intro-title" data-text="BLESON PAUL S">BLESON PAUL S</h1>
+      <p class="intro-sub">B.Tech IT &bull; Aspiring Software Developer &bull; Graphic Designer</p>
+      <button class="enter-btn" id="enterBtn" type="button">
+        <span class="enter-btn-glow"></span>
+        <span class="enter-btn-text">TOUCH TO ENTER RESUME</span>
+      </button>
+      <p class="intro-hint">Cinematic 3D Tilt &bull; Scroll Choreography &bull; Print Ready</p>
+    </div>
+  </div>
+
+  <!-- Background WebGL-style Canvas Particles -->
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+
+  <!-- Top HUD Navigation -->
+  <header class="hud-nav" id="hudNav">
+    <a href="#hero" class="brand">
+      <span class="brand-mark">BP</span>
+      <span>BLESON PAUL S</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#summary">Summary</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+    </nav>
+    <div class="hud-actions">
+      <button class="hud-btn" id="replayIntroBtn" type="button" title="Replay Intro">Replay Reel</button>
+      <button class="hud-btn primary" id="printBtn" type="button" onclick="window.print()">Print / PDF</button>
+    </div>
+  </header>
+
+  <main class="stage" id="mainStage">
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- HERO -->
+    <section class="hero reveal-section" id="hero">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        <span>COIMBATORE, TAMIL NADU, INDIA</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="line">BLESON PAUL S</span>
+      </h1>
+      <p class="hero-role">
+        B.Tech &ndash; Information Technology &nbsp;|&nbsp; Aspiring Software Developer &nbsp;|&nbsp; Graphic Designer
+      </p>
+
+      <div class="contact-strip">
+        <a href="tel:+918220294747" class="contact-chip">+91 8220294747</a>
+        <a href="mailto:blesonpaul783@gmail.com" class="contact-chip">blesonpaul783@gmail.com</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="contact-chip">LinkedIn &#8599;</a>
+        <a href="https://github.com" target="_blank" rel="noreferrer" class="contact-chip">GitHub &#8599;</a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric-card tilt-card">
+          <span class="metric-val" data-count="4">0</span><span class="metric-suffix">+ yrs</span>
+          <span class="metric-label">CorelDRAW Design</span>
+        </div>
+        <div class="metric-card tilt-card">
+          <span class="metric-val" data-count="3">0</span><span class="metric-suffix">+ yrs</span>
+          <span class="metric-label">Video Editing</span>
+        </div>
+        <div class="metric-card tilt-card">
+          <span class="metric-val" data-count="91">0</span><span class="metric-suffix">%</span>
+          <span class="metric-label">Class XII (TN State)</span>
+        </div>
+        <div class="metric-card tilt-card">
+          <span class="metric-val" data-count="94.6" data-decimals="1">0</span><span class="metric-suffix">%</span>
+          <span class="metric-label">Class X (TN State)</span>
+        </div>
+      </div>
+
+      <div class="scroll-cue">
+        <span>SCROLL TO UNLOCK DOSSIER</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <section class="section reveal-section" id="summary">
+      <div class="section-head">
+        <span class="sec-num">01</span>
+        <h2>Professional Summary</h2>
+      </div>
+      <div class="glass-panel tilt-card">
+        <p class="lead-copy">
+          First-year Information Technology undergraduate with a blend of technical curiosity and hands-on creative experience in graphic design and video editing. Interested in software development, mathematics, analytical problem-solving, and emerging technologies. Brings a continuous-learning mindset, creativity, and attention to detail.
+        </p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section reveal-section" id="education">
+      <div class="section-head">
+        <span class="sec-num">02</span>
+        <h2>Education</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-card tilt-card">
+          <div class="card-top">
+            <div>
+              <h3>B.Tech &ndash; Information Technology</h3>
+              <p class="org">KPR Institute of Engineering and Technology (KPRIET), Coimbatore</p>
+            </div>
+            <div class="meta-pill">2026&ndash;2030 &bull; 1st Year</div>
+          </div>
+        </article>
+        <article class="timeline-card tilt-card">
+          <div class="card-top">
+            <div>
+              <h3>Higher Secondary (Class XII)</h3>
+              <p class="org">Tamil Nadu State Board</p>
+            </div>
+            <div class="meta-pill highlight">91%</div>
+          </div>
+        </article>
+        <article class="timeline-card tilt-card">
+          <div class="card-top">
+            <div>
+              <h3>Secondary (Class X)</h3>
+              <p class="org">Tamil Nadu State Board</p>
+            </div>
+            <div class="meta-pill highlight">94.6%</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="section reveal-section" id="skills">
+      <div class="section-head">
+        <span class="sec-num">03</span>
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="grid-3">
+        <div class="glass-panel tilt-card">
+          <span class="tag">Programming (foundational)</span>
+          <h3>Code &amp; Logic</h3>
+          <div class="chips">
+            <span>C</span>
+            <span>Python</span>
+          </div>
+        </div>
+        <div class="glass-panel tilt-card">
+          <span class="tag">Graphic Design</span>
+          <h3>Visual Identity</h3>
+          <div class="chips">
+            <span>CorelDRAW</span>
+            <span>Adobe Photoshop</span>
+            <span>Poster &amp; Banner</span>
+            <span>Thumbnails</span>
+            <span>Typography</span>
+            <span>Visual Composition</span>
+          </div>
+        </div>
+        <div class="glass-panel tilt-card">
+          <span class="tag">Video Editing</span>
+          <h3>Motion &amp; Post</h3>
+          <div class="chips">
+            <span>Wondershare Filmora</span>
+            <span>Adobe Premiere Pro</span>
+            <span>Adobe After Effects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATIVE EXPERIENCE -->
+    <section class="section reveal-section" id="experience">
+      <div class="section-head">
+        <span class="sec-num">04</span>
+        <h2>Creative Experience</h2>
+      </div>
+      <div class="grid-2">
+        <article class="glass-panel tilt-card">
+          <span class="tag">Independent Graphic Designer</span>
+          <h3>Brand &amp; Event Visuals</h3>
+          <p>
+            Approximately 4 years of CorelDRAW experience and 1.5 years of Photoshop experience. Created posters, event banners, thumbnails, and promotional visuals for church events and organizations; applied typography, layout composition, and visual hierarchy.
+          </p>
+        </article>
+        <article class="glass-panel tilt-card">
+          <span class="tag">Video Editing</span>
+          <h3>Promotional &amp; Event Reels</h3>
+          <p>
+            3+ years of experience using Filmora, Premiere Pro, and After Effects to edit promotional and event-related video content.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section class="section reveal-section" id="projects">
+      <div class="section-head">
+        <span class="sec-num">05</span>
+        <h2>Featured Project</h2>
+      </div>
+      <article class="spotlight-card tilt-card">
+        <div class="spotlight-glow"></div>
+        <div class="spotlight-header">
+          <span class="tag">Concept &amp; Research</span>
+          <span class="status-pill">OCR &bull; Fraud Detection</span>
+        </div>
+        <h3>FraudShield &ndash; Fraud Message Detection Concept</h3>
+        <p>
+          Exploring a concept for identifying potentially fraudulent messages through screenshot-based analysis, with an interest in OCR (Optical Character Recognition), message analysis, and fraud detection.
+        </p>
+      </article>
+    </section>
+
+    <!-- STRENGTHS, INTERESTS & LANGUAGES -->
+    <section class="section reveal-section" id="meta">
+      <div class="grid-2">
+        <div class="glass-panel tilt-card">
+          <span class="tag">Core Strengths &amp; Interests</span>
+          <h3>Mindset &amp; Domains</h3>
+          <p class="sub-label">Strengths</p>
+          <div class="chips">
+            <span>Analytical &amp; Logical Thinking</span>
+            <span>Mathematical Reasoning</span>
+            <span>Creative Problem-Solving</span>
+            <span>Adaptability</span>
+            <span>Continuous Learning</span>
+            <span>Attention to Detail</span>
+          </div>
+          <p class="sub-label">Interests</p>
+          <div class="chips">
+            <span>Mathematics</span>
+            <span>Software Development</span>
+            <span>Full-Stack Development</span>
+            <span>Artificial Intelligence</span>
+            <span>Cybersecurity</span>
+          </div>
+        </div>
+        <div class="glass-panel tilt-card">
+          <span class="tag">Languages</span>
+          <h3>Communication</h3>
+          <div class="lang-list">
+            <div class="lang-row"><span>Tamil</span><span class="bar"><i style="--w:100%"></i></span></div>
+            <div class="lang-row"><span>English</span><span class="bar"><i style="--w:90%"></i></span></div>
+            <div class="lang-row"><span>Hindi (Basic)</span><span class="bar"><i style="--w:35%"></i></span></div>
+          </div>
+          <p class="ref-note">References available upon request.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>BLESON PAUL S &bull; Interactive Cinematic Resume &bull; Hosted via GitHub Pages</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
