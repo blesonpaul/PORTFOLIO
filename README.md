@@ -1,4 +1,4 @@
-# Bleson Paul S — Cinematic Resume Portfolio
+# Bleson Paul S — Resume Portfolio
 
 Interactive animated resume portfolio built for GitHub Pages.
 
